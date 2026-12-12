@@ -52,7 +52,7 @@ WidgetMetadata = {
       cacheDuration: 120,
       functionName: "loadList",
       params: [
-        { name: "path", title: "分类", type: "constant", value: "/?orderby=date" },
+        { name: "path", title: "分类", type: "enum", value: "/?orderby=date", enumOptions: [{ title: "最新", value: "/?orderby=date" }, { title: "最多播放", value: "/?orderby=view" }, { title: "最多点赞", value: "/?orderby=like" }, { title: "精选场景", value: "/featured-scenes/" }, { title: "完整影片", value: "/full-movie/" }, { title: "VR", value: "/vr/" }, { title: "Brazzers", value: "/studio/brazzers/" }, { title: "RealityKings", value: "/studio/realitykings/" }, { title: "BangBros", value: "/studio/bangbros/" }, { title: "TeamSkeet", value: "/studio/teamskeet/" }, { title: "NaughtyAmerica", value: "/studio/naughtyamerica/" }] },
         { name: "page", title: "页码", type: "page" },
       ],
     },
@@ -64,7 +64,7 @@ WidgetMetadata = {
       cacheDuration: 120,
       functionName: "loadList",
       params: [
-        { name: "path", title: "分类", type: "constant", value: "/?orderby=view" },
+        { name: "path", title: "分类", type: "enum", value: "/?orderby=view", enumOptions: [{ title: "最新", value: "/?orderby=date" }, { title: "最多播放", value: "/?orderby=view" }, { title: "最多点赞", value: "/?orderby=like" }, { title: "精选场景", value: "/featured-scenes/" }, { title: "完整影片", value: "/full-movie/" }, { title: "VR", value: "/vr/" }, { title: "Brazzers", value: "/studio/brazzers/" }, { title: "RealityKings", value: "/studio/realitykings/" }, { title: "BangBros", value: "/studio/bangbros/" }, { title: "TeamSkeet", value: "/studio/teamskeet/" }, { title: "NaughtyAmerica", value: "/studio/naughtyamerica/" }] },
         { name: "page", title: "页码", type: "page" },
       ],
     },
@@ -76,7 +76,7 @@ WidgetMetadata = {
       cacheDuration: 120,
       functionName: "loadList",
       params: [
-        { name: "path", title: "分类", type: "constant", value: "/?orderby=like" },
+        { name: "path", title: "分类", type: "enum", value: "/?orderby=like", enumOptions: [{ title: "最新", value: "/?orderby=date" }, { title: "最多播放", value: "/?orderby=view" }, { title: "最多点赞", value: "/?orderby=like" }, { title: "精选场景", value: "/featured-scenes/" }, { title: "完整影片", value: "/full-movie/" }, { title: "VR", value: "/vr/" }, { title: "Brazzers", value: "/studio/brazzers/" }, { title: "RealityKings", value: "/studio/realitykings/" }, { title: "BangBros", value: "/studio/bangbros/" }, { title: "TeamSkeet", value: "/studio/teamskeet/" }, { title: "NaughtyAmerica", value: "/studio/naughtyamerica/" }] },
         { name: "page", title: "页码", type: "page" },
       ],
     },
@@ -100,7 +100,7 @@ WidgetMetadata = {
       cacheDuration: 120,
       functionName: "loadList",
       params: [
-        { name: "path", title: "分类", type: "constant", value: "/featured-scenes/" },
+        { name: "path", title: "分类", type: "enum", value: "/featured-scenes/", enumOptions: [{ title: "最新", value: "/?orderby=date" }, { title: "最多播放", value: "/?orderby=view" }, { title: "最多点赞", value: "/?orderby=like" }, { title: "精选场景", value: "/featured-scenes/" }, { title: "完整影片", value: "/full-movie/" }, { title: "VR", value: "/vr/" }, { title: "Brazzers", value: "/studio/brazzers/" }, { title: "RealityKings", value: "/studio/realitykings/" }, { title: "BangBros", value: "/studio/bangbros/" }, { title: "TeamSkeet", value: "/studio/teamskeet/" }, { title: "NaughtyAmerica", value: "/studio/naughtyamerica/" }] },
         { name: "page", title: "页码", type: "page" },
       ],
     },
@@ -112,7 +112,7 @@ WidgetMetadata = {
       cacheDuration: 120,
       functionName: "loadList",
       params: [
-        { name: "path", title: "分类", type: "constant", value: "/full-movie/" },
+        { name: "path", title: "分类", type: "enum", value: "/full-movie/", enumOptions: [{ title: "最新", value: "/?orderby=date" }, { title: "最多播放", value: "/?orderby=view" }, { title: "最多点赞", value: "/?orderby=like" }, { title: "精选场景", value: "/featured-scenes/" }, { title: "完整影片", value: "/full-movie/" }, { title: "VR", value: "/vr/" }, { title: "Brazzers", value: "/studio/brazzers/" }, { title: "RealityKings", value: "/studio/realitykings/" }, { title: "BangBros", value: "/studio/bangbros/" }, { title: "TeamSkeet", value: "/studio/teamskeet/" }, { title: "NaughtyAmerica", value: "/studio/naughtyamerica/" }] },
         { name: "page", title: "页码", type: "page" },
       ],
     },
@@ -124,7 +124,7 @@ WidgetMetadata = {
       cacheDuration: 120,
       functionName: "loadList",
       params: [
-        { name: "path", title: "分类", type: "constant", value: "/vr/" },
+        { name: "path", title: "分类", type: "enum", value: "/vr/", enumOptions: [{ title: "最新", value: "/?orderby=date" }, { title: "最多播放", value: "/?orderby=view" }, { title: "最多点赞", value: "/?orderby=like" }, { title: "精选场景", value: "/featured-scenes/" }, { title: "完整影片", value: "/full-movie/" }, { title: "VR", value: "/vr/" }, { title: "Brazzers", value: "/studio/brazzers/" }, { title: "RealityKings", value: "/studio/realitykings/" }, { title: "BangBros", value: "/studio/bangbros/" }, { title: "TeamSkeet", value: "/studio/teamskeet/" }, { title: "NaughtyAmerica", value: "/studio/naughtyamerica/" }] },
         { name: "page", title: "页码", type: "page" },
       ],
     },
@@ -136,7 +136,7 @@ WidgetMetadata = {
       cacheDuration: 120,
       functionName: "loadList",
       params: [
-        { name: "path", title: "分类", type: "constant", value: "/studio/brazzers/" },
+        { name: "path", title: "分类", type: "enum", value: "/studio/brazzers/", enumOptions: [{ title: "最新", value: "/?orderby=date" }, { title: "最多播放", value: "/?orderby=view" }, { title: "最多点赞", value: "/?orderby=like" }, { title: "精选场景", value: "/featured-scenes/" }, { title: "完整影片", value: "/full-movie/" }, { title: "VR", value: "/vr/" }, { title: "Brazzers", value: "/studio/brazzers/" }, { title: "RealityKings", value: "/studio/realitykings/" }, { title: "BangBros", value: "/studio/bangbros/" }, { title: "TeamSkeet", value: "/studio/teamskeet/" }, { title: "NaughtyAmerica", value: "/studio/naughtyamerica/" }] },
         { name: "page", title: "页码", type: "page" },
       ],
     },
@@ -148,7 +148,7 @@ WidgetMetadata = {
       cacheDuration: 120,
       functionName: "loadList",
       params: [
-        { name: "path", title: "分类", type: "constant", value: "/studio/realitykings/" },
+        { name: "path", title: "分类", type: "enum", value: "/studio/realitykings/", enumOptions: [{ title: "最新", value: "/?orderby=date" }, { title: "最多播放", value: "/?orderby=view" }, { title: "最多点赞", value: "/?orderby=like" }, { title: "精选场景", value: "/featured-scenes/" }, { title: "完整影片", value: "/full-movie/" }, { title: "VR", value: "/vr/" }, { title: "Brazzers", value: "/studio/brazzers/" }, { title: "RealityKings", value: "/studio/realitykings/" }, { title: "BangBros", value: "/studio/bangbros/" }, { title: "TeamSkeet", value: "/studio/teamskeet/" }, { title: "NaughtyAmerica", value: "/studio/naughtyamerica/" }] },
         { name: "page", title: "页码", type: "page" },
       ],
     },
@@ -160,7 +160,7 @@ WidgetMetadata = {
       cacheDuration: 120,
       functionName: "loadList",
       params: [
-        { name: "path", title: "分类", type: "constant", value: "/studio/bangbros/" },
+        { name: "path", title: "分类", type: "enum", value: "/studio/bangbros/", enumOptions: [{ title: "最新", value: "/?orderby=date" }, { title: "最多播放", value: "/?orderby=view" }, { title: "最多点赞", value: "/?orderby=like" }, { title: "精选场景", value: "/featured-scenes/" }, { title: "完整影片", value: "/full-movie/" }, { title: "VR", value: "/vr/" }, { title: "Brazzers", value: "/studio/brazzers/" }, { title: "RealityKings", value: "/studio/realitykings/" }, { title: "BangBros", value: "/studio/bangbros/" }, { title: "TeamSkeet", value: "/studio/teamskeet/" }, { title: "NaughtyAmerica", value: "/studio/naughtyamerica/" }] },
         { name: "page", title: "页码", type: "page" },
       ],
     },
@@ -172,7 +172,7 @@ WidgetMetadata = {
       cacheDuration: 120,
       functionName: "loadList",
       params: [
-        { name: "path", title: "分类", type: "constant", value: "/studio/teamskeet/" },
+        { name: "path", title: "分类", type: "enum", value: "/studio/teamskeet/", enumOptions: [{ title: "最新", value: "/?orderby=date" }, { title: "最多播放", value: "/?orderby=view" }, { title: "最多点赞", value: "/?orderby=like" }, { title: "精选场景", value: "/featured-scenes/" }, { title: "完整影片", value: "/full-movie/" }, { title: "VR", value: "/vr/" }, { title: "Brazzers", value: "/studio/brazzers/" }, { title: "RealityKings", value: "/studio/realitykings/" }, { title: "BangBros", value: "/studio/bangbros/" }, { title: "TeamSkeet", value: "/studio/teamskeet/" }, { title: "NaughtyAmerica", value: "/studio/naughtyamerica/" }] },
         { name: "page", title: "页码", type: "page" },
       ],
     },
@@ -184,7 +184,7 @@ WidgetMetadata = {
       cacheDuration: 120,
       functionName: "loadList",
       params: [
-        { name: "path", title: "分类", type: "constant", value: "/studio/naughtyamerica/" },
+        { name: "path", title: "分类", type: "enum", value: "/studio/naughtyamerica/", enumOptions: [{ title: "最新", value: "/?orderby=date" }, { title: "最多播放", value: "/?orderby=view" }, { title: "最多点赞", value: "/?orderby=like" }, { title: "精选场景", value: "/featured-scenes/" }, { title: "完整影片", value: "/full-movie/" }, { title: "VR", value: "/vr/" }, { title: "Brazzers", value: "/studio/brazzers/" }, { title: "RealityKings", value: "/studio/realitykings/" }, { title: "BangBros", value: "/studio/bangbros/" }, { title: "TeamSkeet", value: "/studio/teamskeet/" }, { title: "NaughtyAmerica", value: "/studio/naughtyamerica/" }] },
         { name: "page", title: "页码", type: "page" },
       ],
     },
@@ -196,7 +196,7 @@ WidgetMetadata = {
       cacheDuration: 120,
       functionName: "loadList",
       params: [
-        { name: "path", title: "分类", type: "constant", value: "/tag/anal/" },
+        { name: "path", title: "分类", type: "enum", value: "/tag/anal/", enumOptions: [{ title: "最新", value: "/?orderby=date" }, { title: "最多播放", value: "/?orderby=view" }, { title: "最多点赞", value: "/?orderby=like" }, { title: "精选场景", value: "/featured-scenes/" }, { title: "完整影片", value: "/full-movie/" }, { title: "VR", value: "/vr/" }, { title: "Brazzers", value: "/studio/brazzers/" }, { title: "RealityKings", value: "/studio/realitykings/" }, { title: "BangBros", value: "/studio/bangbros/" }, { title: "TeamSkeet", value: "/studio/teamskeet/" }, { title: "NaughtyAmerica", value: "/studio/naughtyamerica/" }] },
         { name: "page", title: "页码", type: "page" },
       ],
     },

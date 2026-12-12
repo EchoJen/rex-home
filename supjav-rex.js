@@ -53,7 +53,7 @@ WidgetMetadata = {
       cacheDuration: 120,
       functionName: "loadList",
       params: [
-        { name: "path", title: "分类", type: "constant", value: "/" },
+        { name: "path", title: "分类", type: "enum", value: "/", enumOptions: [{ title: "最新", value: "/" }, { title: "中文字幕", value: "/chinese" }, { title: "无码", value: "/uncensored" }, { title: "无码流出", value: "/uncensored-leaked" }, { title: "有码", value: "/censored" }, { title: "素人", value: "/amateur" }] },
         { name: "page", title: "页码", type: "page" },
       ],
     },
@@ -65,7 +65,7 @@ WidgetMetadata = {
       cacheDuration: 120,
       functionName: "loadList",
       params: [
-        { name: "path", title: "分类", type: "constant", value: "/uncensored" },
+        { name: "path", title: "分类", type: "enum", value: "/uncensored", enumOptions: [{ title: "最新", value: "/" }, { title: "中文字幕", value: "/chinese" }, { title: "无码", value: "/uncensored" }, { title: "无码流出", value: "/uncensored-leaked" }, { title: "有码", value: "/censored" }, { title: "素人", value: "/amateur" }] },
         { name: "page", title: "页码", type: "page" },
       ],
     },
@@ -77,7 +77,7 @@ WidgetMetadata = {
       cacheDuration: 120,
       functionName: "loadList",
       params: [
-        { name: "path", title: "分类", type: "constant", value: "/uncensored-leaked" },
+        { name: "path", title: "分类", type: "enum", value: "/uncensored-leaked", enumOptions: [{ title: "最新", value: "/" }, { title: "中文字幕", value: "/chinese" }, { title: "无码", value: "/uncensored" }, { title: "无码流出", value: "/uncensored-leaked" }, { title: "有码", value: "/censored" }, { title: "素人", value: "/amateur" }] },
         { name: "page", title: "页码", type: "page" },
       ],
     },
@@ -89,7 +89,7 @@ WidgetMetadata = {
       cacheDuration: 120,
       functionName: "loadList",
       params: [
-        { name: "path", title: "分类", type: "constant", value: "/censored" },
+        { name: "path", title: "分类", type: "enum", value: "/censored", enumOptions: [{ title: "最新", value: "/" }, { title: "中文字幕", value: "/chinese" }, { title: "无码", value: "/uncensored" }, { title: "无码流出", value: "/uncensored-leaked" }, { title: "有码", value: "/censored" }, { title: "素人", value: "/amateur" }] },
         { name: "page", title: "页码", type: "page" },
       ],
     },
@@ -101,7 +101,7 @@ WidgetMetadata = {
       cacheDuration: 120,
       functionName: "loadList",
       params: [
-        { name: "path", title: "分类", type: "constant", value: "/chinese" },
+        { name: "path", title: "分类", type: "enum", value: "/chinese", enumOptions: [{ title: "最新", value: "/" }, { title: "中文字幕", value: "/chinese" }, { title: "无码", value: "/uncensored" }, { title: "无码流出", value: "/uncensored-leaked" }, { title: "有码", value: "/censored" }, { title: "素人", value: "/amateur" }] },
         { name: "page", title: "页码", type: "page" },
       ],
     },
@@ -113,7 +113,7 @@ WidgetMetadata = {
       cacheDuration: 120,
       functionName: "loadList",
       params: [
-        { name: "path", title: "分类", type: "constant", value: "/amateur" },
+        { name: "path", title: "分类", type: "enum", value: "/amateur", enumOptions: [{ title: "最新", value: "/" }, { title: "中文字幕", value: "/chinese" }, { title: "无码", value: "/uncensored" }, { title: "无码流出", value: "/uncensored-leaked" }, { title: "有码", value: "/censored" }, { title: "素人", value: "/amateur" }] },
         { name: "page", title: "页码", type: "page" },
       ],
     },
