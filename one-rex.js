@@ -42,7 +42,7 @@ WidgetMetadata = {
       cacheDuration: 120,
       functionName: "loadList",
       params: [
-        { name: "kind", title: "类型", type: "enum", value: "newest", enumOptions: [{ title: "最新", value: "newest" }, { title: "热门", value: "hot" }, { title: "分区", value: "partition" }] },
+        { name: "kind", title: "类型", type: "enumeration", value: "newest", enumOptions: [{ title: "最新", value: "newest" }, { title: "热门", value: "hot" }, { title: "分区", value: "partition" }] },
         { name: "page", title: "页码", type: "page" }
       ]
     },
@@ -54,7 +54,7 @@ WidgetMetadata = {
       cacheDuration: 120,
       functionName: "loadList",
       params: [
-        { name: "kind", title: "类型", type: "enum", value: "hot", enumOptions: [{ title: "最新", value: "newest" }, { title: "热门", value: "hot" }, { title: "分区", value: "partition" }] },
+        { name: "kind", title: "类型", type: "enumeration", value: "hot", enumOptions: [{ title: "最新", value: "newest" }, { title: "热门", value: "hot" }, { title: "分区", value: "partition" }] },
         { name: "page", title: "页码", type: "page" }
       ]
     },
@@ -66,9 +66,9 @@ WidgetMetadata = {
       cacheDuration: 120,
       functionName: "loadList",
       params: [
-        { name: "kind", title: "类型", type: "enum", value: "partition", enumOptions: [{ title: "最新", value: "newest" }, { title: "热门", value: "hot" }, { title: "分区", value: "partition" }] },
+        { name: "kind", title: "类型", type: "enumeration", value: "partition", enumOptions: [{ title: "最新", value: "newest" }, { title: "热门", value: "hot" }, { title: "分区", value: "partition" }] },
         { name: "tag", title: "分区", type: "constant", value: "2" },
-        { name: "partition", title: "分区", type: "enum", value: "jp", enumOptions: [{ title: "日本", value: "jp" }, { title: "国产", value: "cn" }, { title: "欧美", value: "us" }, { title: "直播", value: "live" }] },
+        { name: "partition", title: "分区", type: "enumeration", value: "jp", enumOptions: [{ title: "日本", value: "jp" }, { title: "国产", value: "cn" }, { title: "欧美", value: "us" }, { title: "直播", value: "live" }] },
         { name: "page", title: "页码（页码＝月份，1 为当月）", type: "page" }
       ]
     },
@@ -80,9 +80,9 @@ WidgetMetadata = {
       cacheDuration: 120,
       functionName: "loadList",
       params: [
-        { name: "kind", title: "类型", type: "enum", value: "partition", enumOptions: [{ title: "最新", value: "newest" }, { title: "热门", value: "hot" }, { title: "分区", value: "partition" }] },
+        { name: "kind", title: "类型", type: "enumeration", value: "partition", enumOptions: [{ title: "最新", value: "newest" }, { title: "热门", value: "hot" }, { title: "分区", value: "partition" }] },
         { name: "tag", title: "分区", type: "constant", value: "3" },
-        { name: "partition", title: "分区", type: "enum", value: "cn", enumOptions: [{ title: "日本", value: "jp" }, { title: "国产", value: "cn" }, { title: "欧美", value: "us" }, { title: "直播", value: "live" }] },
+        { name: "partition", title: "分区", type: "enumeration", value: "cn", enumOptions: [{ title: "日本", value: "jp" }, { title: "国产", value: "cn" }, { title: "欧美", value: "us" }, { title: "直播", value: "live" }] },
         { name: "page", title: "页码（页码＝月份，1 为当月）", type: "page" }
       ]
     },
@@ -94,9 +94,9 @@ WidgetMetadata = {
       cacheDuration: 120,
       functionName: "loadList",
       params: [
-        { name: "kind", title: "类型", type: "enum", value: "partition", enumOptions: [{ title: "最新", value: "newest" }, { title: "热门", value: "hot" }, { title: "分区", value: "partition" }] },
+        { name: "kind", title: "类型", type: "enumeration", value: "partition", enumOptions: [{ title: "最新", value: "newest" }, { title: "热门", value: "hot" }, { title: "分区", value: "partition" }] },
         { name: "tag", title: "分区", type: "constant", value: "1" },
-        { name: "partition", title: "分区", type: "enum", value: "us", enumOptions: [{ title: "日本", value: "jp" }, { title: "国产", value: "cn" }, { title: "欧美", value: "us" }, { title: "直播", value: "live" }] },
+        { name: "partition", title: "分区", type: "enumeration", value: "us", enumOptions: [{ title: "日本", value: "jp" }, { title: "国产", value: "cn" }, { title: "欧美", value: "us" }, { title: "直播", value: "live" }] },
         { name: "page", title: "页码（页码＝月份，1 为当月）", type: "page" }
       ]
     },
@@ -108,9 +108,9 @@ WidgetMetadata = {
       cacheDuration: 120,
       functionName: "loadList",
       params: [
-        { name: "kind", title: "类型", type: "enum", value: "partition", enumOptions: [{ title: "最新", value: "newest" }, { title: "热门", value: "hot" }, { title: "分区", value: "partition" }] },
+        { name: "kind", title: "类型", type: "enumeration", value: "partition", enumOptions: [{ title: "最新", value: "newest" }, { title: "热门", value: "hot" }, { title: "分区", value: "partition" }] },
         { name: "tag", title: "分区", type: "constant", value: "4" },
-        { name: "partition", title: "分区", type: "enum", value: "live", enumOptions: [{ title: "日本", value: "jp" }, { title: "国产", value: "cn" }, { title: "欧美", value: "us" }, { title: "直播", value: "live" }] },
+        { name: "partition", title: "分区", type: "enumeration", value: "live", enumOptions: [{ title: "日本", value: "jp" }, { title: "国产", value: "cn" }, { title: "欧美", value: "us" }, { title: "直播", value: "live" }] },
         { name: "page", title: "页码（页码＝月份，1 为当月）", type: "page" }
       ]
     }

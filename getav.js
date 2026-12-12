@@ -45,7 +45,7 @@ WidgetMetadata = {
       cacheDuration: 120,
       functionName: "loadList",
       params: [
-        { name: "category", title: "分类", type: "enum", value: "latest?sort=uploadDate", enumOptions: [{ title: "最新", value: "latest?sort=uploadDate" }, { title: "热门", value: "hot" }, { title: "新片上市", value: "new-releases" }, { title: "字幕", value: "subtitle" }, { title: "无码", value: "uncensored" }, { title: "4K", value: "4k" }] },
+        { name: "category", title: "分类", type: "enumeration", value: "latest?sort=uploadDate", enumOptions: [{ title: "最新", value: "latest?sort=uploadDate" }, { title: "热门", value: "hot" }, { title: "新片上市", value: "new-releases" }, { title: "字幕", value: "subtitle" }, { title: "无码", value: "uncensored" }, { title: "4K", value: "4k" }] },
         { name: "page", title: "页码", type: "page" },
       ],
     },
@@ -57,7 +57,7 @@ WidgetMetadata = {
       cacheDuration: 120,
       functionName: "loadList",
       params: [
-        { name: "category", title: "分类", type: "enum", value: "hot", enumOptions: [{ title: "最新", value: "latest?sort=uploadDate" }, { title: "热门", value: "hot" }, { title: "新片上市", value: "new-releases" }, { title: "字幕", value: "subtitle" }, { title: "无码", value: "uncensored" }, { title: "4K", value: "4k" }] },
+        { name: "category", title: "分类", type: "enumeration", value: "hot", enumOptions: [{ title: "最新", value: "latest?sort=uploadDate" }, { title: "热门", value: "hot" }, { title: "新片上市", value: "new-releases" }, { title: "字幕", value: "subtitle" }, { title: "无码", value: "uncensored" }, { title: "4K", value: "4k" }] },
         { name: "page", title: "页码", type: "page" },
       ],
     },
@@ -69,7 +69,7 @@ WidgetMetadata = {
       cacheDuration: 120,
       functionName: "loadList",
       params: [
-        { name: "category", title: "分类", type: "enum", value: "new-releases", enumOptions: [{ title: "最新", value: "latest?sort=uploadDate" }, { title: "热门", value: "hot" }, { title: "新片上市", value: "new-releases" }, { title: "字幕", value: "subtitle" }, { title: "无码", value: "uncensored" }, { title: "4K", value: "4k" }] },
+        { name: "category", title: "分类", type: "enumeration", value: "new-releases", enumOptions: [{ title: "最新", value: "latest?sort=uploadDate" }, { title: "热门", value: "hot" }, { title: "新片上市", value: "new-releases" }, { title: "字幕", value: "subtitle" }, { title: "无码", value: "uncensored" }, { title: "4K", value: "4k" }] },
         { name: "page", title: "页码", type: "page" },
       ],
     },
@@ -81,7 +81,7 @@ WidgetMetadata = {
       cacheDuration: 120,
       functionName: "loadList",
       params: [
-        { name: "category", title: "分类", type: "enum", value: "subtitle", enumOptions: [{ title: "最新", value: "latest?sort=uploadDate" }, { title: "热门", value: "hot" }, { title: "新片上市", value: "new-releases" }, { title: "字幕", value: "subtitle" }, { title: "无码", value: "uncensored" }, { title: "4K", value: "4k" }] },
+        { name: "category", title: "分类", type: "enumeration", value: "subtitle", enumOptions: [{ title: "最新", value: "latest?sort=uploadDate" }, { title: "热门", value: "hot" }, { title: "新片上市", value: "new-releases" }, { title: "字幕", value: "subtitle" }, { title: "无码", value: "uncensored" }, { title: "4K", value: "4k" }] },
         { name: "page", title: "页码", type: "page" },
       ],
     },
@@ -93,7 +93,7 @@ WidgetMetadata = {
       cacheDuration: 120,
       functionName: "loadList",
       params: [
-        { name: "category", title: "分类", type: "enum", value: "uncensored", enumOptions: [{ title: "最新", value: "latest?sort=uploadDate" }, { title: "热门", value: "hot" }, { title: "新片上市", value: "new-releases" }, { title: "字幕", value: "subtitle" }, { title: "无码", value: "uncensored" }, { title: "4K", value: "4k" }] },
+        { name: "category", title: "分类", type: "enumeration", value: "uncensored", enumOptions: [{ title: "最新", value: "latest?sort=uploadDate" }, { title: "热门", value: "hot" }, { title: "新片上市", value: "new-releases" }, { title: "字幕", value: "subtitle" }, { title: "无码", value: "uncensored" }, { title: "4K", value: "4k" }] },
         { name: "page", title: "页码", type: "page" },
       ],
     },
@@ -105,7 +105,7 @@ WidgetMetadata = {
       cacheDuration: 120,
       functionName: "loadList",
       params: [
-        { name: "category", title: "分类", type: "enum", value: "4k", enumOptions: [{ title: "最新", value: "latest?sort=uploadDate" }, { title: "热门", value: "hot" }, { title: "新片上市", value: "new-releases" }, { title: "字幕", value: "subtitle" }, { title: "无码", value: "uncensored" }, { title: "4K", value: "4k" }] },
+        { name: "category", title: "分类", type: "enumeration", value: "4k", enumOptions: [{ title: "最新", value: "latest?sort=uploadDate" }, { title: "热门", value: "hot" }, { title: "新片上市", value: "new-releases" }, { title: "字幕", value: "subtitle" }, { title: "无码", value: "uncensored" }, { title: "4K", value: "4k" }] },
         { name: "page", title: "页码", type: "page" },
       ],
     },
